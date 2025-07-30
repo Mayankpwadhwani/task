@@ -1,0 +1,11 @@
+.card{
+    max-width: 400px;
+    margin-top: 50px;
+    margin-left: 10px;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    margin-left: 10px;
+}
