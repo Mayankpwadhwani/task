@@ -11,9 +11,12 @@ import {MatButtonModule} from '@angular/material/button';
 import {MatToolbarModule} from '@angular/material/toolbar';
 import {MatCardModule} from '@angular/material/card';
 import {MatInputModule} from '@angular/material/input';
-import {MatSnackBar, MatSnackBarModule} from '@angular/material/snack-bar';
-
-
+import { MatSnackBarModule} from '@angular/material/snack-bar';
+import { LoginComponent } from './login/login.component';
+import {MatFormFieldModule} from '@angular/material/form-field';
+import { SignupComponent } from './signup/signup.component';
+import { HttpClient, HttpClientModule } from '@angular/common/http';
+import { ProductsService } from './products.service';
 
 
 @NgModule({
@@ -21,12 +24,14 @@ import {MatSnackBar, MatSnackBarModule} from '@angular/material/snack-bar';
     AppComponent,
     HomeComponent,
     NavbarComponent,
-    ProductComponent
+    ProductComponent,
+    LoginComponent,
+    SignupComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,FormsModule, BrowserAnimationsModule,MatButtonModule,
-    MatToolbarModule,MatCardModule,MatInputModule,MatSnackBarModule
+    MatToolbarModule,MatCardModule,MatInputModule,MatSnackBarModule,MatFormFieldModule,HttpClientModule
   ],
   providers: [],
   bootstrap: [AppComponent]

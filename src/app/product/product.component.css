@@ -9,3 +9,9 @@
     padding: 10px;
     margin-left: 10px;
 }
+.img{
+    background-size:cover;
+}
+.search{
+    margin-left: 500px;
+}
