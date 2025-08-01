@@ -17,6 +17,8 @@ import {MatFormFieldModule} from '@angular/material/form-field';
 import { SignupComponent } from './signup/signup.component';
 import { HttpClient, HttpClientModule } from '@angular/common/http';
 import { ProductsService } from './products.service';
+import { FilterComponent } from './product/filter/filter.component';
+import {MatCheckboxModule} from '@angular/material/checkbox';
 
 
 @NgModule({
@@ -26,12 +28,13 @@ import { ProductsService } from './products.service';
     NavbarComponent,
     ProductComponent,
     LoginComponent,
-    SignupComponent
+    SignupComponent,
+    FilterComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,FormsModule, BrowserAnimationsModule,MatButtonModule,
-    MatToolbarModule,MatCardModule,MatInputModule,MatSnackBarModule,MatFormFieldModule,HttpClientModule
+    MatToolbarModule,MatCardModule,MatInputModule,MatSnackBarModule,MatFormFieldModule,HttpClientModule,MatCheckboxModule
   ],
   providers: [],
   bootstrap: [AppComponent]

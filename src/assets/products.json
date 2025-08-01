@@ -21,5 +21,61 @@
   "imageUrl": "assets/lim.jpg",
   "instock":2,
   "quantity":0
+  },
+  {
+  "name":"Limcee",
+  "price":100,
+  "discount":20,
+  "imageUrl": "assets/lim.jpg",
+  "instock":0,
+  "quantity":0
+  },
+  {
+  "name":"Limcee",
+  "price":100,
+  "discount":20,
+  "imageUrl": "assets/lim.jpg",
+  "instock":0,
+  "quantity":0
+  },
+  {
+  "name":"Limcee",
+  "price":100,
+  "discount":20,
+  "imageUrl": "assets/lim.jpg",
+  "instock":0,
+  "quantity":0
+  },
+  {
+  "name":"Limcee",
+  "price":100,
+  "discount":20,
+  "imageUrl": "assets/lim.jpg",
+  "instock":2,
+  "quantity":0
+  },
+  {
+  "name":"Limcee",
+  "price":100,
+  "discount":20,
+  "imageUrl": "assets/lim.jpg",
+  "instock":2,
+  "quantity":0
+  },
+  {
+  "name":"Limcee",
+  "price":100,
+  "discount":20,
+  "imageUrl": "assets/lim.jpg",
+  "instock":2,
+  "quantity":0
+  },{
+  "name":"Limcee",
+  "price":100,
+  "discount":20,
+  "imageUrl": "assets/lim.jpg",
+  "instock":0,
+  "quantity":0
   }
+
   ]

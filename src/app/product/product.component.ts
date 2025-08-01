@@ -20,6 +20,9 @@ interface prod{
 export class ProductComponent implements OnInit{
   products:prod[]=[];
   filteredproducts:prod[]=[]
+  totalProductCount:number=0;
+  totalProductsinstock:number=0;
+  totalproductsoutofstock:number=0;
   
   constructor(
     private productsService:ProductsService,private http:HttpClient
@@ -31,9 +34,12 @@ export class ProductComponent implements OnInit{
       this.products=data;
       this.filteredproducts=this.products
       console.log(this.products)
+      this.totalProductCount=this.products.length;
+     this.totalProductsinstock=this.products.filter(p=>p.instock).length;
+     this.totalproductsoutofstock=this.products.filter(p=>p.instock==0).length;
     });
   }
-
+ 
   search:string="  "
   display=true
 

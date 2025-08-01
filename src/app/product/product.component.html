@@ -3,6 +3,14 @@
 <button mat-button color="primary" (click)="onclick()" [disabled]="!search">search</button><br> 
 <p [hidden]="display"><strong>You have searched for:</strong>{{search}}</p>
 
+
+<app-filter
+
+    [all]="totalProductCount"
+    [inStock]="totalProductsinstock"
+    [outofStock]="totalproductsoutofstock">
+
+</app-filter>
 <div class="cards">
 <mat-card *ngFor="let details of products" class="card">
 <mat-card-header>
