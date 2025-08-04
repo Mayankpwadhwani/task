@@ -24,5 +24,6 @@ private apiUrl = './assets/products.json';
  constructor(private http: HttpClient) {}
  getproducts(): Observable<prod[]> {
    return this.http.get<prod[]>(this.apiUrl);
+   
  }
 }
