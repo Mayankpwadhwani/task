@@ -1,5 +1,4 @@
 import { Component } from '@angular/core';
-
 @Component({
   selector: 'app-root',
   templateUrl: './app.component.html',
@@ -24,6 +23,7 @@ export class AppComponent {
   }
 }
   
+
   decrement(){
     if(this.details.instock > 0){
     this.details.instock--

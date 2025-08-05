@@ -1,0 +1,39 @@
+
+<input class="search" matInput [(ngModel)]="search" type="search">
+<button mat-button color="primary" (click)="onclick()" [disabled]="!search">search</button><br> 
+<p [hidden]="display"><strong>You have searched for:</strong>{{search}}</p>
+
+
+<app-filter
+
+    [all]="totalProductCount"
+    [inStock]="totalProductsinstock"
+    [outofStock]="totalproductsoutofstock"
+    (selectedfilterbutton)="onFilterChange($event)"
+    >
+
+
+</app-filter>
+<div class="cards" >
+<mat-card *ngFor="let details of products" class="card">
+<mat-card-header>
+    <mat-card-title>
+        {{details.name}}
+    </mat-card-title>
+</mat-card-header>
+
+<mat-card-content>
+    <img class="img" [src]="details.imageUrl" >
+    <p>this is a vitamin c medicine</p>
+<p>price is : {{details.price}}</p>
+<p>the discount offerred:{{details.discount + "%"}}</p>
+<P>final price:{{getFinalPrice(details)}}</P>
+<p>Only {{details.instock}} Left</p>
+<p>{{details.instock > 0 ? 'Available' : 'NotAvailable'}}</p>
+</mat-card-content>
+<button mat-button (click)="decrement(details)">-</button>
+<span>{{details.quantity}}</span>
+<button mat-button (click)="increment(details)">+</button> 
+</mat-card> 
+</div>
+

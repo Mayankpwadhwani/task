@@ -1,0 +1,6 @@
+<span class="filter">Filter:</span>
+
+
+  <input type="radio" name="filter" value="all" [(ngModel)]="selectedButton" (change)="onselect"  ><span>{{'All ('+all+') '}}</span>
+  <input type="radio" name="filter" value="instock" [(ngModel)]="selectedButton" (change)="onselect"><span>{{'Instock ('+inStock+')'}}</span>
+  <input type="radio" name="filter" value="outof" [(ngModel)]="selectedButton" (change)="onselect"><span>{{'outofStock('+outofStock+')'}}</span>
