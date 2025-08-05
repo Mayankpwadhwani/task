@@ -4,10 +4,12 @@ import { ProductComponent } from './product/product.component';
 import { LoginComponent } from './login/login.component';
 import { SignupComponent } from './signup/signup.component';
 import { TableComponent } from './shared/table/table.component';
+import { authGuard } from './auth.guard';
+
 
 const routes: Routes = [
   {
-  path:'product',component:ProductComponent,loadChildren:()=>import('./product/product.module').then(x=>x.ProductModule)
+  path:'product',component:ProductComponent,loadChildren:()=>import('./product/product.module').then(x=>x.ProductModule),canActivate:[authGuard]
 },
 {
   path:'login',component:LoginComponent

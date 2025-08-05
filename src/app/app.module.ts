@@ -10,7 +10,6 @@ import { SignupComponent } from './signup/signup.component';
 import { HttpClientModule } from '@angular/common/http';
 import { ProductModule } from './product/product.module';
 import { SharedModule } from './shared/shared.module';
-import { TableComponent } from './shared/table/table.component';
 
 
 @NgModule({

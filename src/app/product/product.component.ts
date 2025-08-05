@@ -32,7 +32,6 @@ export class ProductComponent implements OnInit{
     this.productsService.getproducts().subscribe((data)=>{
       this.products=data;
       this.filteredproducts=this.products
-      console.log(this.products)
       this.totalProductCount=this.products.length;
      this.totalProductsinstock=this.products.filter(p=>p.instock).length;
      this.totalproductsoutofstock=this.products.filter(p=>p.instock==0).length;
@@ -67,7 +66,10 @@ increment(details:prod){
   }
   }
 
-
+  selectedbutton:string='all'
+  onFilterChange(value:string){
+    this.selectedbutton=value;
+  }
 
 
 

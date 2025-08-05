@@ -28,13 +28,13 @@ constructor(
 ngOnInit(): void {
     this.productsService.getproducts().subscribe((data)=>{
     this.products=data;
-
+    this.table.emit(this.products);
     
 });
 
 }
  @Output() 
- arrayEmitted = new EventEmitter<string[]>();
+ table = new EventEmitter<prod[]>();
  
  
 }

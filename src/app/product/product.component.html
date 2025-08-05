@@ -8,10 +8,13 @@
 
     [all]="totalProductCount"
     [inStock]="totalProductsinstock"
-    [outofStock]="totalproductsoutofstock">
+    [outofStock]="totalproductsoutofstock"
+    (selectedfilterbutton)="onFilterChange($event)"
+    >
+
 
 </app-filter>
-<div class="cards">
+<div class="cards" >
 <mat-card *ngFor="let details of products" class="card">
 <mat-card-header>
     <mat-card-title>

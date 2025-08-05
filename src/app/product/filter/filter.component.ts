@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 
 @Component({
   selector: 'app-filter',
@@ -16,5 +16,14 @@ export class FilterComponent {
   @Input()
   outofStock:number=0;
 
-  
+  @Output()
+  selectedfilterbutton= new EventEmitter<string>();
+
+
+
+  selectedButton:string='all';
+  onselect(){
+    this.selectedfilterbutton.emit(this.selectedButton);
+  }
+
 }
